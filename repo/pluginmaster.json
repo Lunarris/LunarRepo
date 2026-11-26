@@ -106,5 +106,29 @@
     "DownloadLinkInstall": "https://github.com/Lunarris/Altio/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Lunarris/Altio/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/Lunarris/Altio/releases/latest/download/latest.zip"
+  },
+  {
+    "Author": "Lunarris",
+    "Name": "Lunar Sync",
+    "InternalName": "LunarSync",
+    "Punchline": "Private mod sync for a small friend group.",
+    "Description": "Private Sync service for friends. Will work for others but uknown users will be removed.",
+    "AssemblyVersion": "0.1.0.0",
+    "RepoUrl": "https://github.com/Lunarris/LunarSync",
+    "IconUrl": "https://raw.githubusercontent.com/Lunarris/LunarRepo/refs/heads/main/icons/LunarSyncIcon.png",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "sync",
+      "social"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/Lunarris/LunarSync/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Lunarris/LunarSync/releases/latest/download/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Lunarris/LunarSync/releases/latest/download/latest.zip"
   }
 ]
