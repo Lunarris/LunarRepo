@@ -113,7 +113,7 @@
     "InternalName": "LunarSync",
     "Punchline": "Private mod sync for a small friend group.",
     "Description": "Private Sync service for friends. Will work for others but uknown users will be removed.",
-    "AssemblyVersion": "0.1.0.0",
+    "AssemblyVersion": "0.1.0.1",
     "RepoUrl": "https://github.com/Lunarris/LunarSync",
     "IconUrl": "https://raw.githubusercontent.com/Lunarris/LunarRepo/refs/heads/main/icons/LunarSyncIcon.png",
     "ApplicableVersion": "any",
