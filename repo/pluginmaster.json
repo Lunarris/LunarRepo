@@ -130,5 +130,28 @@
     "DownloadLinkInstall": "https://github.com/Lunarris/LunarSync/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Lunarris/LunarSync/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/Lunarris/LunarSync/releases/latest/download/latest.zip"
+  },
+  {
+    "Author": "Lunarris",
+    "Name": "Twitchy",
+    "InternalName": "TwitchAudio",
+    "Punchline": "Listen to Twitch streams in game.",
+    "Description": "Simple twitch radio player for venues using OpenGL and LibMPV to play in game.",
+    "AssemblyVersion": "1.0.0.0",
+    "RepoUrl": "https://github.com/Lunarris/Twitch-Player",
+    "IconUrl": "https://raw.githubusercontent.com/Lunarris/Twitch-Player/master/TwitchAudio/images/Twitchy.png",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "music"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/Lunarris/Twitch-Player/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Lunarris/Twitch-Player/releases/latest/download/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Lunarris/Twitch-Player/releases/latest/download/latest.zip"
   }
 ]
